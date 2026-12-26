@@ -1,7 +1,7 @@
 
 ## Hi there 👋
 
-I am a Computer Science student at **Rutgers University** specializing in backend architecture, secure financial infrastructure, and cloud-scale optimization.
+I am a Computer Science and Data Science student at **Rutgers University**. I work on backend systems, trading infrastructure, and macOS utilities.
 
 * 🔭 **I’m currently working on**: Building high-concurrency transaction engines and refining secure, event-driven cloud backends.
 * 🌱 **I’m currently learning**: Advanced distributed systems design and specialized optimizations for mission-critical financial software.
@@ -13,7 +13,7 @@ I am a Computer Science student at **Rutgers University** specializing in backen
 
 ### 🛠️ Technical Stack
 
-* **Languages**: Java, Python, SQL, JavaScript/TypeScript
+* **Languages**: Java, Python, Swift, SQL, JavaScript/TypeScript
 * **Backend**: Spring Boot 3, FastAPI, Redis, PostgreSQL
 * **Cloud (AWS)**: S3, Lambda, Rekognition, DynamoDB
 * **Machine Learning**: TensorFlow, MobileNetV2, OpenCV
@@ -21,5 +21,7 @@ I am a Computer Science student at **Rutgers University** specializing in backen
 
 ### 🚀 Key Projects
 
+* **[Vorssaint Custom](https://github.com/dsun-1/vorssaint-custom)** — My Swift fork of Vorssaint Utils. I added Night Shift scheduling and fades, refined brightness and notch volume controls, and carried those changes across upstream releases.
+* **[HellaBandz](https://github.com/dsun-1/hellabandz)** — A HackRU team project for paper trading with AI strategy agents. I contributed to the execution worker, ledger accounting, replay and recovery tests, benchmarks, and the trading terminal.
 * **VisionVault**: An intelligent hybrid-cloud curation pipeline using edge AI to optimize cloud storage.
 * **EquiSpend**: A high-performance financial advocacy app featuring Redis-based caching to minimize latency.
