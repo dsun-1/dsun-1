@@ -19,9 +19,3 @@ I am a Computer Science and Data Science student at **Rutgers University**. I wo
 * **Machine Learning**: TensorFlow, MobileNetV2, OpenCV
 * **Tools**: Git, Docker, GitHub Actions, Jira, Agile Methodologies
 
-### 🚀 Key Projects
-
-* **[Vorssaint Custom](https://github.com/dsun-1/vorssaint-custom)** — My Swift fork of Vorssaint Utils. I added Night Shift scheduling and fades, refined brightness and notch volume controls, and carried those changes across upstream releases.
-* **[HellaBandz](https://github.com/dsun-1/hellabandz)** — A HackRU team project for paper trading with AI strategy agents. I contributed to the execution worker, ledger accounting, replay and recovery tests, benchmarks, and the trading terminal.
-* **VisionVault**: An intelligent hybrid-cloud curation pipeline using edge AI to optimize cloud storage.
-* **EquiSpend**: A high-performance financial advocacy app featuring Redis-based caching to minimize latency.
